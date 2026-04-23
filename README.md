@@ -177,7 +177,6 @@ http://localhost:8080/api/v1
 #### Steps
 ```
 git clone https://github.com/AathikaAjmalBasha/WestminsterSmartCampus.git
-cd smart-campus
 mvn clean install
 ```
 #### Run Application
